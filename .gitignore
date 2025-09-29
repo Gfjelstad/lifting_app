@@ -1,0 +1,23 @@
+# Go build artifacts
+*.exe
+tmp/
+
+# Database
+data/
+*.db
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# Tailwind generated CSS
+web/static/css/output.css
+
+# Tailwind standalone CLI
+tailwindcss.exe
